@@ -1,0 +1,6 @@
+{
+  "name": "Avanza Empreendimentos",
+  "description": "Imobiliária de alto padrão em Sorocaba e região, oferecendo imóveis exclusivos e atendimento premium.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
